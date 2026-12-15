@@ -23,10 +23,12 @@ goit-java-dev-m03/
 ```
 
 ## Prerequisites
+
 - Java 17 or higher
 - Gradle (or use the included Gradle Wrapper `./gradlew`)
 
 ## Running Tests
+
 To run the JUnit 5 test suite from the terminal, execute:
 ```bash
 ./gradlew test
